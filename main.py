@@ -27,13 +27,12 @@ class LockScript:
 
 
 # k its a consensus public value for this protocol
-k = 0x123 # private key
-K = k*G # public key
+k = 0x123
+K = k*G 
 # Bob (Receiver)
-# x = b'Hello World!' # The secret
 x = b'Bobssecrete'
 print("Bob generate a secret:", x)
-Y = hash_to_curve(x) # hash_to_curve    
+Y = hash_to_curve(x)    
 print("Bob compute and sends point Y to Alice:", Y)
 
 # Alice (Sender)
