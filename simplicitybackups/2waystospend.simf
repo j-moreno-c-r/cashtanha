@@ -1,0 +1,33 @@
+mod witness {
+    const SPEND_PATH: Either<u256, u256> = Right(0x9bf49a6a0755f953811fce125f2683d50429c3bb49e074147e0089a52eae155f);
+}
+
+mod param {
+    const EXPECTED_HASH_X: u256 = 0x3034f1d855651180a6ae0ab3fb46c2b87501297e491e665a097f2f7d4ef5c835;
+    const EXPECTED_HASH_Y: u256 = 0x3034f1d855651180a6ae0ab3fb46c2b87501297e491e665a097f2f7d4ef5c835;
+}
+
+fn sha2(string: u256) -> u256 {
+    let hasher: Ctx8 = jet::sha_256_ctx_8_init();
+    let hasher: Ctx8 = jet::sha_256_ctx_8_add_32(hasher, string);
+    jet::sha_256_ctx_8_finalize(hasher)
+}
+
+fn verify_with_timelock(preimage_x: u256) {
+    let timeout: Height = 1000;
+    jet::check_lock_height(timeout);
+    let hash: u256 = sha2(preimage_x);
+    assert!(jet::eq_256(hash, param::EXPECTED_HASH_X));
+}
+
+fn verify_alternative(preimage_y: u256) {
+    let hash: u256 = sha2(preimage_y);
+    assert!(jet::eq_256(hash, param::EXPECTED_HASH_Y));
+}
+
+fn main() {
+    match witness::SPEND_PATH {
+        Left(preimage_x: u256) => verify_with_timelock(preimage_x),
+        Right(preimage_y: u256) => verify_alternative(preimage_y),
+    }
+}

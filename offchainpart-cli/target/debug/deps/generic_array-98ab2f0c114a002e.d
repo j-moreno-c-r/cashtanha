@@ -1,0 +1,11 @@
+/home/joaozinho/castanha/offchainpart-cli/target/debug/deps/libgeneric_array-98ab2f0c114a002e.rmeta: /home/joaozinho/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/generic-array-0.12.4/src/lib.rs /home/joaozinho/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/generic-array-0.12.4/src/hex.rs /home/joaozinho/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/generic-array-0.12.4/src/impls.rs /home/joaozinho/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/generic-array-0.12.4/src/arr.rs /home/joaozinho/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/generic-array-0.12.4/src/functional.rs /home/joaozinho/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/generic-array-0.12.4/src/iter.rs /home/joaozinho/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/generic-array-0.12.4/src/sequence.rs
+
+/home/joaozinho/castanha/offchainpart-cli/target/debug/deps/generic_array-98ab2f0c114a002e.d: /home/joaozinho/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/generic-array-0.12.4/src/lib.rs /home/joaozinho/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/generic-array-0.12.4/src/hex.rs /home/joaozinho/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/generic-array-0.12.4/src/impls.rs /home/joaozinho/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/generic-array-0.12.4/src/arr.rs /home/joaozinho/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/generic-array-0.12.4/src/functional.rs /home/joaozinho/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/generic-array-0.12.4/src/iter.rs /home/joaozinho/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/generic-array-0.12.4/src/sequence.rs
+
+/home/joaozinho/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/generic-array-0.12.4/src/lib.rs:
+/home/joaozinho/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/generic-array-0.12.4/src/hex.rs:
+/home/joaozinho/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/generic-array-0.12.4/src/impls.rs:
+/home/joaozinho/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/generic-array-0.12.4/src/arr.rs:
+/home/joaozinho/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/generic-array-0.12.4/src/functional.rs:
+/home/joaozinho/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/generic-array-0.12.4/src/iter.rs:
+/home/joaozinho/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/generic-array-0.12.4/src/sequence.rs:
