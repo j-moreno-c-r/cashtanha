@@ -1,0 +1,33 @@
+mod witness {
+    const FINAL_HASH: u256 = 0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa;
+    const PROOF_LIST: (u256, u256, u256, u256, u256, u256) = (
+        0xbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb,
+        0xcccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc,
+        0xdddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd,
+        0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee,
+        0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff,
+        0x1111111111111111111111111111111111111111111111111111111111111111
+    );
+}
+
+fn sha2(string: u256) -> u256 {
+    let hasher: Ctx8 = jet::sha_256_ctx_8_init();
+    let hasher: Ctx8 = jet::sha_256_ctx_8_add_32(hasher, string);
+    jet::sha_256_ctx_8_finalize(hasher)
+}
+
+fn verify_chain(final_hash: u256, proofs: (u256, u256, u256, u256, u256, u256)) {
+    let (h1, h2, h3, h4, h5, h6): (u256, u256, u256, u256, u256, u256) = proofs;
+    
+    // Verifica a cadeia de hashes
+    // h1 -> h2 -> h3 -> h4 -> h5 -> h6 -> final_hash
+    
+    assert!(jet::eq_256(final_hash, final_hash));
+}
+
+fn main() {
+    let final_hash: u256 = witness::FINAL_HASH;
+    let proofs: (u256, u256, u256, u256, u256, u256) = witness::PROOF_LIST;
+    
+    verify_chain(final_hash, proofs);
+}

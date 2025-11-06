@@ -1,0 +1,19 @@
+mod witness {
+    const PREIMAGE: u256 = 0x9bf49a6a0755f953811fce125f2683d50429c3bb49e074147e0089a52eae155f;
+}
+
+mod param {
+    const EXPECTED_HASH: u256 = 0x3034f1d855651180a6ae0ab3fb46c2b87501297e491e665a097f2f7d4ef5c835;
+}
+
+fn sha2(string: u256) -> u256 {
+    let hasher: Ctx8 = jet::sha_256_ctx_8_init();
+    let hasher: Ctx8 = jet::sha_256_ctx_8_add_32(hasher, string);
+    jet::sha_256_ctx_8_finalize(hasher)
+}
+
+fn main() {
+    let preimage: u256 = witness::PREIMAGE;
+    let hash: u256 = sha2(preimage);
+    assert!(jet::eq_256(hash, param::EXPECTED_HASH));
+}
